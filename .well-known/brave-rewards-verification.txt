@@ -1,0 +1,4 @@
+This is a Brave Creators publisher verification file.
+
+Domain: vancealexander.github.io
+Token: df59ca609d594d619229b365567a321595a9f90286e21b643f3dc107438b6610
